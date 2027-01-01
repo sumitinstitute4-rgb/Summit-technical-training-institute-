@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summit Technical Institute</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #172554;
+}
+header {
+  background: linear-gradient(120deg, #063b70, #087b91);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+header h1 {
+  font-size: 27px;
+}
+main {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px #0001;
+}
+h2 {
+  text-align: center;
+  color: #075985;
+}
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 15px 0;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #087b91;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+.note {
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 18px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>SUMMIT TECHNICAL INSTITUTE</h1>
+  <p>Technical Training &amp; Certificate Verification</p>
+</header>
+<main>
+  <div class="card">
+    <h2>Student Certificate Verification</h2>
+    <p style="text-align:center">
+      আপনার রেজিস্ট্রেশন নম্বর লিখে সার্টিফিকেট যাচাই করুন।
+    </p>
+    <input type="text" id="registration"
+      placeholder="Enter Registration Number">
+    <button onclick="searchStudent()">SEARCH</button>
+    <div id="result" class="note">
+      শিক্ষার্থীর তথ্য এখানে দেখা যাবে।
+    </div>
+  </div>
+</main>
+<footer>
+  © Summit Technical Institute
+</footer>
+<script>
+function searchStudent() {
+  const reg = document.getElementById("registration").value.trim();
+  const result = document.getElementById("result");
+  if (!reg) {
+    result.innerText = "অনুগ্রহ করে রেজিস্ট্রেশন নম্বর লিখুন।";
+    return;
+  }
+  result.innerText = "ডেটাবেস সংযোগের কাজ পরবর্তী ধাপে সম্পন্ন হবে।";
+}
+</script>
+</body>
+</html>
